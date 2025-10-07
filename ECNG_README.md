@@ -109,12 +109,5 @@ The application will automatically open in your default web browser at `http://l
 
 This prototype is built with a clear pathway for future scalability. This involves migrating the Streamlit UI to a modern frontend framework (e.g., React.js) and decoupling the ML pipeline via a lightweight API—a skill set explicitly valued by the client's upcoming Remote React hiring requirements.
 
-### Submission Package Contents
-- `app.py` - Complete source code with comprehensive documentation
-- `requirements.txt` - All necessary dependencies
-- `README.md` - This technical documentation
-- (Optional) Live demo deployment link
-
----
 
 **The ECNG delivers enterprise-grade, emotion-aware text generation that transforms how organizations communicate with empathy and precision at scale.**
